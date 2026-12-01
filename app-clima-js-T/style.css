@@ -1,0 +1,86 @@
+html,
+body{
+  margin: 0;
+  padding: 0%;
+
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+  }
+
+  #video-fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+}
+  
+  .contenedor-superior {
+    position: fixed;
+    top: 20px;
+    left: 51%;
+    transform: translateX(-50%);
+    z-index: 10;
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+    align-items: center;
+  }
+  
+  h1 {
+
+    color: rgb(255, 123, 0);
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.6);
+  }
+
+  h2 {
+
+    color: rgb(255, 0, 0);
+    text-shadow: 1px 2px 4px rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.315);
+    background-clip: text;
+  }
+  
+  h3 {
+
+    color: rgb(255, 0, 0);
+    text-shadow: 1px 2px 4px rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.315);
+    background-clip: text;
+  }
+  
+  input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    width: 60%;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #eeff00;
+    color: #000000;
+    border: none;
+    cursor: pointer;
+  }
+  
+  #datosClima {
+    margin-top: 30px;
+    font-size: 18px;
+    color: white;
+    text-shadow: 2px 2px 4px fgba(0, 0, 0, 0.85);
+  }
+
+  #datosClima img{
+    filter: brightness(1.8) contrast(1.2) drop-shadow(0 0 8px rgba(255, 255, 255, 0.8));
+  }
+

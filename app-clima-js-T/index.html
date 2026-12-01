@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Aplicación del Clima</title>
+</head>
+
+<body>
+
+<audio id="musicaFondo" autoplay loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<video autoplay muted loop playsinl id="video-fondo">
+<source src="Clima.mp4" type="video/mp4">
+Tu navegador no soporta la reproducción de video.
+</video>
+
+<div class="contenedor-superior">
+<h1>Aplicación de Clima</h1>
+<input type="text" id="ciudadEntrada" placeholder="Ingrese una ciudad">
+<button id="botonBusqueda">Buscar</button>
+<div id="datosClima"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
